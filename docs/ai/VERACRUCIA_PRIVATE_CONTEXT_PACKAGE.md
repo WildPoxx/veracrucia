@@ -2,17 +2,17 @@
 
 Este documento define o pacote privado recomendado para dar ao Claude acesso canonico amplo sem publicar o corpus completo no GitHub.
 
-O pacote em si deve ser fornecido por Project Knowledge privado, Google Drive conectado, upload manual ou outra fonte controlada por Mario. Este arquivo no GitHub publico e apenas o guia de montagem e leitura.
+O pacote em si deve ser fornecido pelo repositorio privado `WildPoxx/veracrucia-privado`, por Project Knowledge privado, upload manual ou outra fonte controlada por Mario. Este arquivo no GitHub publico e apenas o guia de montagem e leitura.
 
 ## Regra Central
 
 O repositorio publico `WildPoxx/veracrucia` contem metodo, skills e uma Biblia Publica controlada. O canon detalhado vive no workspace privado local:
 
 ```text
-C:\Users\amari\source\Veracrucia
+C:\Users\amari\git\Veracrucia-privado
 ```
 
-Se Claude tiver acesso local ao Windows, deve usar `C:\Users\amari\source\Veracrucia` como raiz canonica local. Se estiver no Claude web, deve usar Google Drive, GitHub, Project Knowledge ou arquivos anexados, porque uma skill nao concede acesso direto ao disco C por si so. Em todos os casos, deve tratar os arquivos abaixo como fontes canonicas, respeitando a ordem de precedencia.
+Se Claude tiver acesso local ao Windows, deve usar `C:\Users\amari\git\Veracrucia-privado` como raiz canonica local. Se estiver no Claude web, deve usar o repositorio privado `WildPoxx/veracrucia-privado`, Project Knowledge ou arquivos anexados, porque uma skill nao concede acesso direto ao disco C por si so. Em todos os casos, deve tratar os arquivos abaixo como fontes canonicas, respeitando a ordem de precedencia.
 
 ## Ordem De Precedencia
 
@@ -57,10 +57,10 @@ Adicionar quando a tarefa exigir continuidade fina:
 
 ## Prompt De Uso Para Claude
 
-Quando o Drive ou Project Knowledge privado estiver conectado, Mario pode usar:
+Quando o repositorio privado estiver conectado, Mario pode usar:
 
 ```text
-Use o repositorio WildPoxx/veracrucia como camada publica de metodo e skills. Use a pasta privada de Veracrucia no Google Drive como fonte canonica quando estiver no Claude web. Se estiver em Claude Code/local com acesso ao filesystem, use C:\Users\amari\source\Veracrucia como raiz canonica local. Quando houver conflito, priorize: minhas instrucoes na conversa, cenas atuais, Biblia privada, estruturas de enredo, diretrizes de estilo e so depois a Biblia publica/GitHub. Antes de inventar qualquer fato, procure no material canonico ou marque como inferencia.
+Use o repositorio WildPoxx/veracrucia como camada publica de metodo e skills. Use o repositorio privado WildPoxx/veracrucia-privado como fonte canonica quando estiver no Claude web. Se estiver em Claude Code/local com acesso ao filesystem, use C:\Users\amari\git\Veracrucia-privado como raiz canonica local. Quando houver conflito, priorize: minhas instrucoes na conversa, cenas atuais, Biblia privada, estruturas de enredo, diretrizes de estilo e so depois a Biblia publica/GitHub. Antes de inventar qualquer fato, procure no material canonico ou marque como inferencia.
 ```
 
 ## Cuidados
