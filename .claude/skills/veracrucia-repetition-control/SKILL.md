@@ -27,6 +27,7 @@ If the answer is uncertain, mark it as suspect and search or compare nearby proj
 - **Structural repetition:** same sentence architecture with different words, such as "X era A, B, C; personagem tinha D, E, F."
 - **Functional repetition:** same narrative solution reused for different problems, such as institution-versus-affection, city-versus-body, body-versus-machine, or archive-versus-truth.
 - **Rhetorical repetition:** neat antithesis, explanatory contrast, decorative triad, punchline paragraph, or "not merely X but Y" style move.
+- **Abstract aphoristic conversion:** polished formulas such as `transformar X em Y`, `converter X em Y`, `fazer de X um Y`, or similar moral summaries that compress social, institutional or affective complexity into a clean detachable sentence.
 - **Imagetic repetition:** same family of sensory or symbolic images, such as metallic taste, dirty rain, concrete fatigue, city swallowing, body as machine, pressure in the ear.
 - **Rhythmic repetition:** repeated cadence of short sentence clusters, setup-then-punchline, or isolated one-liners.
 - **Onomastic repetition:** reused surnames, given names, brands, street names, institutions, acronyms, invented terms, or similar phonetic shapes.
@@ -119,6 +120,39 @@ Do not over-track neutral words. Track only items whose recurrence would be noti
 - If one POV used a rhetorical move, do not give the same move to another POV unless the repetition is intentional.
 - For names, search before inventing; prefer project-specific naming logic over model-default surnames or reused phonetics.
 - For motifs, repeat by transformation, not copy: change context, object, pressure, and consequence.
+
+## Risco de Lapidacao Falsa
+
+Treat as suspicious any sentence that seems polished, quotable, clever or "literary" when isolated, but does not add new scene work.
+
+Ask:
+
+- Could this sentence be pulled out as a slogan?
+- Is it summarizing a contrast the scene already shows?
+- Does it sound like intelligence rather than perception?
+- Is it a neat antithesis standing in for concrete pressure?
+- Does it make the passage feel more written without making it more necessary?
+
+Common risk shapes:
+
+- "the place transformed X into Y";
+- "X converted Y into Z" when Y is a messy institutional, social or affective process that the paragraph has not yet earned as abstraction;
+- "there were children who... and children who...";
+- "not in X, not in Y, but in Z";
+- abstract nouns carrying emotion already available through objects;
+- one-line paragraphs that exist mainly to punch the reader.
+
+Repair by returning to the information nucleus:
+
+- object;
+- gesture;
+- route;
+- body memory;
+- social access;
+- institutional rule;
+- cost or consequence.
+
+Do not ban aphorism. Permit it when the paragraph's tone, POV pressure, accumulated scene rhythm, and nearby concrete matter invite abstraction. Otherwise, prefer a more irregular, procedural or discursive sentence that keeps Mario's cadence and the scene's friction.
 
 ## Output Guidance
 
