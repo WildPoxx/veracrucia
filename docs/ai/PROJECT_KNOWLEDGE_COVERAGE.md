@@ -39,7 +39,7 @@ Arquivos esperados no repositorio:
 Raiz local de trabalho:
 
 ```text
-C:\Users\amari\source\Veracrucia
+C:\Users\amari\git\Veracrucia-privado
 ```
 
 Pastas autorais e sensiveis ficam fora do Git publico por padrao:
@@ -57,7 +57,7 @@ Pastas autorais e sensiveis ficam fora do Git publico por padrao:
 
 ## Regra de interpretacao
 
-Se Claude nao encontrar capitulos, biblia privada, dossies de estilo ou referencias no GitHub, isso nao significa ausencia de canon. Significa que o repositorio publico contem a camada de coordenacao, skills e uma Biblia Publica controlada. O material autoral detalhado depende de anexos, conexao local, Google Drive, Project Knowledge privado ou instrucao direta de Mario.
+Se Claude nao encontrar capitulos, biblia privada, dossies de estilo ou referencias no GitHub, isso nao significa ausencia de canon. Significa que o repositorio publico contem a camada de coordenacao, skills e uma Biblia Publica controlada. O material autoral detalhado depende de anexos, repositorio privado, conexao local, Project Knowledge privado ou instrucao direta de Mario.
 
 ## Contexto privado recomendado
 
