@@ -161,7 +161,7 @@ Nomes documentados no vault privado e reconhecidos como orbitais ou figuras de s
 - Quixabinha;
 - Sargento Walter Braga;
 - Delegado Gaspar Solano;
-- Perita Ligia Sorrentino;
+- Perita Ligia Sorentino;
 - Caio Livio Borges Villar;
 - Bruno Hoyt;
 - Leticia Hoyt;
