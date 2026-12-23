@@ -69,6 +69,16 @@ Use the relevant axes:
 - repetition across scenes, POVs, motifs, names, images and rhetorical structures;
 - originality, memorability and afterimage.
 
+## Testes de Estrutura
+
+Aplicar em parecer de cena ou capítulo, junto com os 4C (Continuidade, Causalidade, Contraste, Consequência) de `docs/ai/REGRAS_DOS_4_4C_4E_4V.md`.
+
+**Teste de sequência.** Ler a cena junto com a anterior e com a última do mesmo personagem. Ligar as cenas com "por causa disso"; se só couber "e depois", apontar. Se a batida se repete, dizer o que ela custa agora que não custava antes. Se não custa nada, propor cortar, fundir ou agravar.
+
+**Teste do personagem que não age.** Quando o protagonista não conduz a ação, verificar: há um pedido claro feito a ele? Ele responde, desvia, mente ou cala? Quem paga por isso? O texto percebe a falha ou a desculpa? Não sugerir que ele vire investigador ou herói.
+
+**Teste das quatro armas.** Matéria, ideia, compaixão e vontade: qual sustenta a cena e qual falta? Apontar a ausência só quando ela enfraquece o efeito pretendido.
+
 ## Quality Labels
 
 Use carefully:
@@ -91,6 +101,7 @@ Use carefully:
 Check:
 
 - action as narrative spine;
+- 4C: Continuidade, Causalidade, Contraste, Consequência;
 - 4E: Enquadrar, Encarnar, Encadear, Ecoar;
 - 4V: Voz, Valor, Vetor, Volume;
 - Campo, Arquivo, Rastro;
@@ -104,6 +115,25 @@ Check:
 - no direct speech bloat;
 - POV grammar matching the focal character.
 - no false recurrence from LLM shortcut patterns: literal repetition, structural repetition, functional repetition, repeated names, repeated images or repeated cadences.
+- no prolixidade literaria: added length must justify itself by adding action, perception, memory, city, pressure, consequence or rhythm that could not be achieved more economically.
+- no false craftsmanship: ornate description, long paragraphing or "beautiful" phrasing should not be mistaken for artisanal care.
+
+## Diagnostico de Prolixidade Literaria
+
+When evaluating a revision, distinguish:
+
+- **Densidade:** multiple functions concentrated in image, gesture, route, object or sentence.
+- **Prolixidade:** many words surrounding a simple function.
+- **Diletantismo:** ornament that tries to convince the reader of literary quality without advancing scene, character, city, pressure or consequence.
+
+If a revised passage grows in length, identify the gain. If the gain is not clear, recommend compression.
+
+Useful questions:
+
+1. What did this added sentence make the reader know, feel or infer that was not already available?
+2. Did the passage keep the original scene vector, or did it pause to admire itself?
+3. Is the contrast being shown through memory and matter, or explained as thesis?
+4. Does the ending use a sentence earned by the paragraph, or a detachable flourish?
 
 ## Output Formats
 
